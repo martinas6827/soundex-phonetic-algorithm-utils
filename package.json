@@ -1,6 +1,6 @@
 {
   "name": "soundex-phonetic-algorithm-utils",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Turns words into four-character Soundex codes for matching similar English names.",
   "type": "module",
   "main": "src/index.js",
